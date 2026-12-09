@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Формы — НИУ ВШЭ СПб</title>
+</head>
+<body id="top">
+<h1>НИУ ВШЭ — Санкт-Петербург</h1>
+<p><a href="index.html">Главная</a> | <a href="buildings.html">Корпуса</a> | <a href="life.html">Учёба</a> | <a href="campus.html">Фото и таблица</a> | <b>Формы</b> | <a href="passport.html">DOM чтение</a> | <a href="latin.html">Латиница</a> | <a href="task.html">Задача 1013</a> | <a href="campus.html#album">Закладка: альбом</a> | <a href="https://spb.hse.ru/" target="_blank">spb.hse.ru</a> | <a href="https://www.hse.ru/" target="_blank"><img src="images/thumb.png" width="20" height="20" alt="ВШЭ"> hse.ru</a></p>
+<hr>
+<p><a href="#s1">Раздел 1</a> | <a href="#s2">Раздел 2</a> | <a href="#top">к началу</a></p>
+<h2>Формы на удалённый сервер</h2>
+<p>Обе формы отправляют POST на https://httpbin.org/post (откроется в новой вкладке). Поля уже заполнены.</p>
+<h3 id="s1">Раздел 1. Контактные данные</h3>
+<form action="https://httpbin.org/post" method="post" target="_blank">
+<p><label>Фамилия <input type="text" name="surname" value="Швечков"></label></p>
+<p><label>Имя <input type="text" name="firstname" value="Антон"></label></p>
+<p><label>Группа <input type="text" name="group" value="БАНЭК255С"></label></p>
+<p><label>Мобильный телефон <input type="text" name="mobile" value="+7 911 000-00-00"></label></p>
+<p><label>Электронная почта <input type="text" name="email" value="anseshvechkov@edu.hse.ru"></label></p>
+<p><label>Дата отправки <input type="date" name="send_date" value="2026-10-21"></label></p>
+<input type="hidden" name="discipline_group" value="1">
+<p><button type="submit">Отправить контакты</button></p>
+</form>
+<p><a href="#top">к началу</a></p>
+<h3 id="s2">Раздел 2. Запись на экскурсию по кампусу</h3>
+<form action="https://httpbin.org/post" method="post" target="_blank">
+<p><label>Имя на бейдже (text) <input type="text" name="badge_name" value="Антон"></label></p>
+<p><label>Курс (number) <input type="number" name="course" value="1" min="1" max="4"></label></p>
+<p>Корпус старта (radio)<br>
+<label><input type="radio" name="start_building" value="kantemirovskaya" checked> Кантемировская</label><br>
+<label><input type="radio" name="start_building" value="griboyedov"> Грибоедова</label><br>
+<label><input type="radio" name="start_building" value="pechatnikov"> Союза Печатников</label></p>
+<p>Что показать (checkbox)<br>
+<label><input type="checkbox" name="show_atrium" value="yes" checked> атриум</label><br>
+<label><input type="checkbox" name="show_yard" value="yes" checked> двор</label><br>
+<label><input type="checkbox" name="show_library" value="yes"> библиотеку</label></p>
+<p><label>Дата экскурсии (date) <input type="date" name="tour_date" value="2026-11-01"></label></p>
+<p><label>Пароль записи (password) <input type="password" name="tour_password" value="hse-spb"></label></p>
+<input type="hidden" name="campus" value="hse_spb">
+<p><button type="submit">Отправить заявку (значения по умолчанию)</button></p>
+</form>
+<p><a href="#top">к началу</a></p>
+
+<hr>
+<p>Швечков А. · БАНЭК255С · информационная среда НИУ ВШЭ СПб</p>
+</body>
+</html>

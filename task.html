@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Решение алгоритмической задачи</title>
+</head>
+<body id="top">
+<h1>НИУ ВШЭ — Санкт-Петербург</h1>
+<p><a href="index.html">Главная</a> | <a href="buildings.html">Корпуса</a> | <a href="life.html">Учёба</a> | <a href="campus.html">Фото и таблица</a> | <a href="forms.html">Формы</a> | <a href="passport.html">DOM чтение</a> | <a href="latin.html">Латиница</a> | <b>Задача 1013</b> | <a href="campus.html#album">Закладка: альбом</a> | <a href="https://spb.hse.ru/" target="_blank">spb.hse.ru</a> | <a href="https://www.hse.ru/" target="_blank"><img src="images/thumb.png" width="20" height="20" alt="ВШЭ"> hse.ru</a></p>
+<hr>
+<h2>Решение алгоритмической задачи</h2>
+<p><strong>Номер:</strong> 1013. Даны вещественные числа X и Y. Вычислить Z. Z = XY при X &gt; Y, Z = ln(X + Y) в противном случае.</p>
+<form name="form_z" action="https://httpbin.org/post" method="post" target="_blank" onsubmit="return solveZ();">
+<p>Для поисковика:</p>
+<p>Формулировка задачи</p>
+<p>Даны вещественные числа X и Y. Вычислить Z. Z = XY при X &gt; Y, Z = ln(X + Y) иначе.</p>
+<p><label>X: <input id="x" name="x" type="text" value="5"></label></p>
+<p><label>Y: <input id="y" name="y" type="text" value="2"></label></p>
+<p>Результат решения задачи: <input id="result" name="result" value="не определен"></p>
+<p><label>Комментарий: <input id="comment" name="comment" type="text" value="не определен" size="50"></label></p>
+<input type="hidden" name="task_number" value="1013">
+<p>
+<button type="button" onclick="solveZ()">действие 1: решить</button>
+<button type="submit">действие 2: отправить на сервер</button>
+</p>
+</form>
+
+<hr>
+<p>Швечков А. · БАНЭК255С · информационная среда НИУ ВШЭ СПб</p>
+<script src="js/task.js"></script>
+</body>
+</html>
